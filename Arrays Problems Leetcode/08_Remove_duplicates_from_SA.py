@@ -30,3 +30,6 @@ def removeDuplicates(nums):
     return i + 1
 nums = [1,1,2,3,3,4,4,5]
 print(removeDuplicates(nums))
+
+#TC :- O(n)
+#SC :- 0(1)

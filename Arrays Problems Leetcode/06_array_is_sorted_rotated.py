@@ -50,3 +50,6 @@ def Arraysortedrotated(arr):
 
 arr =[2,1,3,4]
 print(Arraysortedrotated(arr))
+
+#TC :- O(n)
+#SC :- O(1)

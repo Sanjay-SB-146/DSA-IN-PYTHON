@@ -7,3 +7,5 @@ def isSorted(nums):
 nums = [1,2,3,3,4,4,5]
 
 print(isSorted(nums))
+#TC :- O(n)
+#SC :- O(1)
