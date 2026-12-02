@@ -16,3 +16,6 @@ nums = [2,5,-2,4,-4,8,9]
 k = removeNegative(nums)
 print(k)
 print(nums[:k])
+
+#TC :- O(n)
+#SC :- O(1)

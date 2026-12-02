@@ -43,3 +43,6 @@ def removeElement(nums, val):
 nums = [3,2,2,5]
 val = 2
 print(removeElement(nums,val))
+
+#TC :- O(n)
+#SC :- O(1)
